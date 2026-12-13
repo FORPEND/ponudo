@@ -1,7 +1,7 @@
 {
-  "verzija": "1.0.9",
-  "datum": "2026-11-04",
-  "opis": "izvoz cjenika i uvoz izmjere iz GLM Mjerenja",
+  "verzija": "1.1.5",
+  "datum": "2026-12-13",
+  "opis": "uredniji PDF, avans i prijenos obveze po ponudi, grupiranje po prostorijama",
   "stranica": "https://forpend.github.io/ponudo/",
   "preuzimanje": "https://github.com/FORPEND/ponudo/releases/latest/download/PONUDO-win.zip"
 }

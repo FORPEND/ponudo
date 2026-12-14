@@ -1,7 +1,7 @@
 {
-  "verzija": "1.1.5",
-  "datum": "2026-12-13",
-  "opis": "uredniji PDF, avans i prijenos obveze po ponudi, grupiranje po prostorijama",
+  "verzija": "1.1.6",
+  "datum": "2026-12-14",
+  "opis": "podsjetnik „Je li potrebno?“ — program sam pita za štemanje, šutu, čišćenje i ostalo",
   "stranica": "https://forpend.github.io/ponudo/",
   "preuzimanje": "https://github.com/FORPEND/ponudo/releases/latest/download/PONUDO-win.zip"
 }
